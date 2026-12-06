@@ -2007,7 +2007,7 @@ html.lenis.lenis-smooth {
 }
 
 .p-footer__right {
-  min-height: 390px;
+  min-height: 410px;
 }
 @media (min-width: 1024px) {
   .p-footer__right {
@@ -2018,7 +2018,7 @@ html.lenis.lenis-smooth {
 .p-matter {
   position: relative;
   width: 100%;
-  height: 390px;
+  height: 410px;
   border-radius: 28px;
   background-color: var(--color-light-grey);
   overflow: hidden;
@@ -2054,10 +2054,10 @@ html.lenis.lenis-smooth {
 .p-matter__tag {
   background-color: var(--color-pink);
   color: var(--color-black);
-  border-radius: 9px;
-  font-size: 13.5px;
+  border-radius: 10px;
+  font-size: 14.5px;
   line-height: 1.2;
-  padding: 8px 14px;
+  padding: 9px 15px;
   white-space: nowrap;
   font-weight: 400;
 }
@@ -2071,8 +2071,8 @@ html.lenis.lenis-smooth {
 }
 
 .p-matter__circle {
-  width: 74px;
-  height: 74px;
+  width: 92px;
+  height: 92px;
 }
 @media (min-width: 769px) {
   .p-matter__circle {
